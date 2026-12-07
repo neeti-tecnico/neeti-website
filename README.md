@@ -33,7 +33,7 @@ src/app/                as páginas: cada pasta corresponde a um endereço
   page.tsx                /          home
   curso/page.tsx          /curso     o curso de ETI
   team/page.tsx           /team      direção atual e histórico
-  contactos/page.tsx      /contactos contactos e órgãos sociais
+  contactos/page.tsx      /contactos contactos e mapa
   shelf/page.tsx          /shelf     link para a Shelf (Drive)
   shop/page.tsx           /shop      (em desenvolvimento)
   layout.tsx              estrutura comum a todas as páginas (título, língua, fonte)
@@ -50,12 +50,14 @@ src/components/         peças reutilizáveis (menu, footer, secções, hero)
 | Notícias e eventos da home | `src/data/news.ts` (vazio = secção escondida no site publicado) |
 | Faixa "Junta-te ao NEETI" | `src/components/join-band.tsx` |
 | Direção atual e anos anteriores | `src/app/team/page.tsx` (listas `currentYearDirectors` e `pastYears`) |
-| Emails e órgãos sociais | `src/app/contactos/page.tsx` |
+| Emails, telefone e mapa de contactos | `src/app/contactos/page.tsx` |
 | Redes sociais no rodapé | `src/components/footer.tsx` |
 | Título e descrição do site | `src/app/layout.tsx` |
 | Fotos | colocar em `public/` e referir pelo nome (ex.: `/foto.jpg`) |
 
 ## Como contribuir
+
+Guia completo para quem vai trabalhar no site pela primeira vez: **[CONTRIBUTING.md](CONTRIBUTING.md)**. Em resumo:
 
 1. Cria um branch a partir do `main`: `git checkout -b nome-da-alteracao`
 2. Faz as alterações e confirma que `npm run build` passa sem erros.
